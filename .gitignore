@@ -1,0 +1,23 @@
+# OS generated files
+Thumbs.db
+
+# Editing tools and IDEs
+*~
+~*
+*.swp
+*.bak
+*.tmp
+
+# Compiled source
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.pyc
+*.ear
+
+# Misc stuff
+/tmp
+tmp/**/*
